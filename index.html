@@ -5,3 +5,61 @@
 const translations={de:{tag:'Willkommen bei Global Vision',hero:'Deine Vision. Dein Weg.',intro:'Entdecke ausgewählte Produkte und neue Möglichkeiten, dich persönlich und beruflich weiterzuentwickeln.',shop:'Produkte entdecken',join:'Teampartner werden',paths:'Zwei Wege. Eine Vision.',explore:'Entdecke deine Möglichkeiten',products:'Für Kunden',productsText:'Informiere dich über das Sortiment und besuche den offiziellen Onlineshop. Produktdetails und Bestellbedingungen findest du dort.',partners:'Für zukünftige Teampartner',partnersText:'Du interessierst dich für eine selbstständige Vertriebstätigkeit? Informiere dich über die Bedingungen und entscheide in Ruhe.',disclose:'Hinweis: Die Links führen zu externen Seiten des jeweiligen Anbieters. Eine Registrierung oder Bestellung erfolgt dort. Es gibt keine Garantie für Einkommen oder bestimmte Ergebnisse.',philosophy:'Unsere Philosophie',valuesTitle:'Vertrauen. Transparenz. Entwicklung.',valuesText:'Global Vision steht für einen respektvollen Austausch, ehrliche Informationen und langfristige Beziehungen. Du entscheidest selbst, welcher Weg zu dir passt.',footer:'Unabhängige Informations- und Empfehlungsseite. Impressum, Datenschutz und Kontakt werden vor Veröffentlichung ergänzt.'},it:{tag:'Benvenuto in Global Vision',hero:'La tua visione. Il tuo percorso.',intro:'Scopri prodotti selezionati e nuove opportunità di crescita personale e professionale.',shop:'Scopri i prodotti',join:'Diventa partner',paths:'Due percorsi. Una visione.',explore:'Scopri le tue possibilità',products:'Per i clienti',productsText:'Esplora la gamma e visita il negozio online ufficiale. Troverai lì dettagli sui prodotti e condizioni di acquisto.',partners:'Per futuri partner',partnersText:'Ti interessa un’attività di vendita indipendente? Informati sulle condizioni e scegli con calma.',disclose:'Nota: i link portano a siti esterni del rispettivo fornitore. Registrazioni e ordini si effettuano lì. Non sono garantiti guadagni o risultati specifici.',philosophy:'La nostra filosofia',valuesTitle:'Fiducia. Trasparenza. Crescita.',valuesText:'Global Vision promuove dialogo rispettoso, informazioni sincere e relazioni durature. Scegli tu il percorso più adatto.',footer:'Sito informativo e di segnalazione indipendente. Dati legali, privacy e contatti saranno aggiunti prima della pubblicazione.'},en:{tag:'Welcome to Global Vision',hero:'Your vision. Your path.',intro:'Discover selected products and new opportunities for personal and professional growth.',shop:'Explore products',join:'Become a partner',paths:'Two paths. One vision.',explore:'Explore your opportunities',products:'For customers',productsText:'Browse the range and visit the official online shop. Product details and purchasing terms are available there.',partners:'For future partners',partnersText:'Interested in independent sales? Review the terms and make an informed decision at your own pace.',disclose:'Note: Links lead to external provider websites. Registration and orders take place there. No income or specific results are guaranteed.',philosophy:'Our philosophy',valuesTitle:'Trust. Transparency. Growth.',valuesText:'Global Vision values respectful dialogue, honest information and lasting relationships. You choose the path that suits you.',footer:'Independent information and referral website. Legal notice, privacy policy and contact details will be added before publication.'}};
 function setLanguage(lang){document.documentElement.lang=lang;document.querySelectorAll('[data-i]').forEach(el=>el.textContent=translations[lang][el.dataset.i]);document.querySelectorAll('[data-lang]').forEach(el=>el.classList.toggle('active',el.dataset.lang===lang));}document.querySelectorAll('[data-lang]').forEach(el=>el.addEventListener('click',()=>setLanguage(el.dataset.lang)));document.getElementById('year').textContent=new Date().getFullYear();
 </script></body></html>
+const extra = {
+zh:['欢迎来到 Global Vision','你的愿景，你的道路。','探索精选产品以及个人和职业发展的新机会。','探索产品','成为合作伙伴','两条道路，一个愿景。','探索你的机会','面向客户','浏览产品系列并访问官方网上商店。','面向未来合作伙伴','了解独立销售业务及其相关条件。','链接指向外部网站。不保证收入或特定结果。','我们的理念','信任、透明、成长。','我们重视诚信、尊重和长期关系。','独立信息与推荐网站。法律信息、隐私政策及联系方式尚待补充。'],
+hi:['Global Vision में आपका स्वागत है','आपकी दृष्टि। आपका रास्ता।','चुनिंदा उत्पादों और व्यक्तिगत व पेशेवर विकास के अवसरों को जानें।','उत्पाद देखें','पार्टनर बनें','दो रास्ते। एक दृष्टि।','अपने अवसर खोजें','ग्राहकों के लिए','उत्पादों और खरीद की शर्तों के लिए आधिकारिक ऑनलाइन दुकान देखें।','भावी पार्टनरों के लिए','स्वतंत्र बिक्री के अवसर और शर्तें जानें।','लिंक बाहरी वेबसाइटों पर जाते हैं। आय या परिणाम की गारंटी नहीं है।','हमारा दर्शन','विश्वास। पारदर्शिता। विकास।','हम सम्मान, ईमानदारी और दीर्घकालिक संबंधों को महत्व देते हैं।','स्वतंत्र सूचना और अनुशंसा वेबसाइट। कानूनी और संपर्क जानकारी जोड़ी जानी बाकी है।'],
+es:['Bienvenido a Global Vision','Tu visión. Tu camino.','Descubre productos seleccionados y nuevas oportunidades de crecimiento personal y profesional.','Descubre los productos','Conviértete en socio','Dos caminos. Una visión.','Explora tus oportunidades','Para clientes','Consulta el catálogo y las condiciones de compra en la tienda oficial.','Para futuros socios','Infórmate sobre la actividad de venta independiente y sus condiciones.','Los enlaces llevan a sitios externos. No se garantizan ingresos ni resultados específicos.','Nuestra filosofía','Confianza. Transparencia. Crecimiento.','Valoramos el respeto, la honestidad y las relaciones duraderas.','Sitio independiente de información y recomendación. Información legal, privacidad y contacto pendientes.'],
+fr:['Bienvenue chez Global Vision','Votre vision. Votre chemin.','Découvrez des produits sélectionnés et de nouvelles possibilités de développement personnel et professionnel.','Découvrir les produits','Devenir partenaire','Deux chemins. Une vision.','Explorez vos possibilités','Pour les clients','Consultez les produits et les conditions dans la boutique officielle.','Pour les futurs partenaires','Découvrez les conditions de cette activité de vente indépendante.','Les liens mènent vers des sites externes. Aucun revenu ni résultat précis ne sont garantis.','Notre philosophie','Confiance. Transparence. Développement.','Nous privilégions le respect, la sincérité et les relations durables.','Site indépendant d’information et de recommandation. Mentions légales, confidentialité et contact à compléter.'],
+ar:['مرحبًا بك في Global Vision','رؤيتك. طريقك.','اكتشف منتجات مختارة وفرصًا جديدة للتطور الشخصي والمهني.','اكتشف المنتجات','كن شريكًا','طريقان. رؤية واحدة.','اكتشف فرصك','للعملاء','تصفح المنتجات وشروط الشراء في المتجر الرسمي.','للشركاء المستقبليين','تعرف على نشاط البيع المستقل وشروطه.','الروابط تؤدي إلى مواقع خارجية. لا يوجد ضمان للدخل أو النتائج.','فلسفتنا','الثقة. الشفافية. التطور.','نقدر الاحترام والصدق والعلاقات طويلة الأمد.','موقع مستقل للمعلومات والتوصيات. المعلومات القانونية والخصوصية والاتصال قيد الاستكمال.'],
+bn:['Global Vision-এ স্বাগতম','আপনার দৃষ্টি। আপনার পথ।','নির্বাচিত পণ্য এবং ব্যক্তিগত ও পেশাগত উন্নতির সুযোগ আবিষ্কার করুন।','পণ্য দেখুন','অংশীদার হোন','দুটি পথ। একটি লক্ষ্য।','আপনার সুযোগ খুঁজুন','গ্রাহকদের জন্য','অফিশিয়াল অনলাইন দোকানে পণ্য ও ক্রয়ের শর্ত দেখুন।','ভবিষ্যৎ অংশীদারদের জন্য','স্বাধীন বিক্রয় কার্যক্রম ও শর্ত সম্পর্কে জানুন।','লিংকগুলো বাইরের ওয়েবসাইটে নিয়ে যায়। আয় বা ফলাফলের নিশ্চয়তা নেই।','আমাদের দর্শন','বিশ্বাস। স্বচ্ছতা। উন্নতি।','আমরা সম্মান, সততা এবং দীর্ঘমেয়াদি সম্পর্ককে গুরুত্ব দিই।','স্বাধীন তথ্য ও সুপারিশের ওয়েবসাইট। আইনি ও যোগাযোগের তথ্য সংযোজন বাকি।'],
+pt:['Bem-vindo à Global Vision','A tua visão. O teu caminho.','Descobre produtos selecionados e novas oportunidades de crescimento pessoal e profissional.','Descobrir produtos','Tornar-se parceiro','Dois caminhos. Uma visão.','Explora as tuas oportunidades','Para clientes','Consulta os produtos e as condições de compra na loja oficial.','Para futuros parceiros','Conhece as condições da atividade de vendas independente.','Os links levam a sites externos. Não há garantia de rendimentos ou resultados específicos.','A nossa filosofia','Confiança. Transparência. Crescimento.','Valorizamos o respeito, a honestidade e as relações duradouras.','Site independente de informação e recomendação. Informações legais, privacidade e contactos por completar.'],
+ru:['Добро пожаловать в Global Vision','Твоё видение. Твой путь.','Открой для себя избранные продукты и возможности личного и профессионального роста.','Посмотреть продукты','Стать партнёром','Два пути. Одно видение.','Открой свои возможности','Для клиентов','Изучи ассортимент и условия покупки в официальном магазине.','Для будущих партнёров','Узнай об условиях самостоятельной деятельности в сфере продаж.','Ссылки ведут на внешние сайты. Доход и конкретные результаты не гарантируются.','Наша философия','Доверие. Прозрачность. Развитие.','Мы ценим уважение, честность и долгосрочные отношения.','Независимый информационный сайт. Правовая информация, конфиденциальность и контакты будут дополнены.'],
+id:['Selamat datang di Global Vision','Visimu. Jalanmu.','Temukan produk pilihan dan peluang pengembangan pribadi serta profesional.','Jelajahi produk','Menjadi mitra','Dua jalan. Satu visi.','Temukan peluangmu','Untuk pelanggan','Lihat produk dan ketentuan pembelian di toko resmi.','Untuk calon mitra','Pelajari kegiatan penjualan mandiri dan ketentuannya.','Tautan menuju situs eksternal. Pendapatan atau hasil tertentu tidak dijamin.','Filosofi kami','Kepercayaan. Transparansi. Pertumbuhan.','Kami menghargai rasa hormat, kejujuran dan hubungan jangka panjang.','Situs informasi dan rekomendasi independen. Informasi hukum, privasi dan kontak belum dilengkapi.']
+};
+
+const keys = Object.keys(translations.de);
+Object.entries(extra).forEach(([lang, values]) => {
+  translations[lang] = Object.fromEntries(
+    keys.map((key, i) => [key, values[i]])
+  );
+});
+
+const languages = {
+  de:'Deutsch',
+  it:'Italiano',
+  en:'English',
+  zh:'中文',
+  hi:'हिन्दी',
+  es:'Español',
+  fr:'Français',
+  ar:'العربية',
+  bn:'বাংলা',
+  pt:'Português',
+  ru:'Русский',
+  id:'Indonesia'
+};
+
+const menu = document.createElement('select');
+menu.setAttribute('aria-label','Language');
+menu.style.cssText = 'max-width:150px;padding:10px;border:1px solid #b28b43;border-radius:8px;background:white;color:#173f32;font-size:16px;';
+
+Object.entries(languages).forEach(([code,name]) => {
+  menu.add(new Option(name,code));
+});
+
+document.querySelector('.lang').replaceChildren(menu);
+
+function changeLanguage(lang) {
+  setLanguage(lang);
+  document.documentElement.dir = lang === 'ar' ? 'rtl' : 'ltr';
+  menu.value = lang;
+  document.title = 'Global Vision | ' + translations[lang].hero;
+  try { localStorage.setItem('gvLanguage',lang); } catch(e) {}
+}
+
+menu.addEventListener('change',() => changeLanguage(menu.value));
+
+let saved = 'de';
+try { saved = localStorage.getItem('gvLanguage') || 'de'; } catch(e) {}
+changeLanguage(translations[saved] ? saved : 'de');
+
